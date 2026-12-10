@@ -235,6 +235,19 @@
     font-size:clamp(30px,7vw,50px);letter-spacing:.3em;text-transform:uppercase;line-height:1.15;
   }
   .tour .none{text-align:center;color:var(--cream);font-size:18px;margin:40px 0 10px}
+.shows{max-width:760px;margin:26px auto 8px;text-align:left}
+.show{display:flex;align-items:center;gap:18px;padding:16px 6px;border-bottom:1px solid rgba(255,255,255,.14)}
+.show:last-child{border-bottom:none}
+.show .d{text-align:center;min-width:62px;background:var(--panel);border-radius:10px;padding:8px 0}
+.show .mo{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--red)}
+.show .dy{font-size:28px;font-weight:700;color:var(--cream);line-height:1.05}
+.show .wd{font-size:12px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:1px}
+.show .v{flex:1}
+.show .v h3{margin:0 0 3px;font-size:19px;color:var(--cream)}
+.show .v p{margin:0;color:var(--ink-dim);font-size:15px}
+.show .t{text-align:right;font-weight:700;color:var(--cream);white-space:nowrap}
+.show .t p{margin:3px 0 0;font-weight:400;font-size:13px;color:var(--ink-dim);white-space:normal;max-width:170px}
+@media(max-width:560px){.show{gap:12px}.show .t p{max-width:110px}}
   .tour .sub{text-align:center;color:var(--ink-dim);max-width:460px;margin:0 auto 20px}
 
   /* ---------- join ---------- */
@@ -611,9 +624,14 @@
   <div id="shows">
   <section class="tour">
     <div class="wrap">
-      <h2>2026 Tour Dates</h2>
-      <p class="none">No events at the moment</p>
-      <p class="sub">New dates are coming. Join the list below and you'll hear it first when they drop.</p>
+      <h2>Upcoming Shows</h2>
+      <div class="shows">
+        <div class="show"><div class="d"><div class="mo">Dec</div><div class="dy">31</div><div class="wd">Thu</div></div><div class="v"><h3>Hillsborough County Fairgrounds</h3><p>Dover, FL</p></div><div class="t">7:00 PM<p>New Year's Eve</p></div></div>
+        <div class="show"><div class="d"><div class="mo">Jan</div><div class="dy">1</div><div class="wd">Fri</div></div><div class="v"><h3>Redneck Yacht Club</h3><p>Punta Gorda, FL</p></div><div class="t">7:00 PM<p>Opening for Charlie Farley \u00b7 merch all weekend</p></div></div>
+        <div class="show"><div class="d"><div class="mo">Jan</div><div class="dy">10</div><div class="wd">Sun</div></div><div class="v"><h3>Gibsonton Bike Fest</h3><p>Gibsonton, FL</p></div><div class="t">7:00 PM<p>With Soul Circus Cowboys</p></div></div>
+        <div class="show"><div class="d"><div class="mo">Feb</div><div class="dy">13</div><div class="wd">Sat</div></div><div class="v"><h3>North Carolina</h3><p>City to be announced</p></div><div class="t">7:00 PM<p></p></div></div>
+      </div>
+      <p class="sub">More dates are coming. Join the list below and you'll hear it first when they drop.</p>
       <div class="center-row" style="margin-top:6px">
         <a class="btn btn-ghost btn-sm" href="#join">Join the List</a>
       </div>
@@ -716,7 +734,7 @@
       <div class="cashapp">
         <div>
           <div class="lbl">Pay by Cash App</div>
-          <div class="tag">$CodyTagHere</div>
+          <div class="tag">Cody Niemeier</div>
         </div>
         <div class="msg-row">
           <a class="btn btn-red" href="https://www.instagram.com/countrycody_/" target="_blank" rel="noopener">Message on Instagram</a>

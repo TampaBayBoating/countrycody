@@ -633,7 +633,7 @@
           <input type="email" id="signupEmail" placeholder="your@email.com" autocomplete="email" aria-label="Email address" />
           <button class="btn btn-red" type="submit">Sign Up</button>
           <div class="fine">Free to join. Unsubscribe anytime.</div>
-          <div class="done" id="signupDone">You're in — watch your inbox. (Preview: the list switches on at launch.)</div>
+          <div class="done" id="signupDone">You're in — watch your inbox.</div>
         </form>
       </div>
     </div>
@@ -737,7 +737,7 @@
         <h2>Booking</h2>
         <p>Venues, festivals &amp; private events. Reach out direct — the fastest answers are on Instagram or Facebook.</p>
         <div class="msg-row">
-          <a class="btn btn-red btn-sm" href="https://www.instagram.com/countrycody_/" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn btn-red btn-sm" href="https://www.instagram.com/countrycody_/" target="_blank" rel="noopener">Instagram</a> <a class="btn btn-ghost btn-sm" href="mailto:codeinemuzik@gmail.com">Email</a>
           <a class="btn btn-ghost btn-sm" href="https://www.facebook.com/CodyLeeCountryCody/" target="_blank" rel="noopener">Facebook</a>
         </div>
       </div>
@@ -799,8 +799,19 @@
       return;
     }
     email.style.borderColor = '';
-    document.getElementById('signupDone').style.display = 'block';
-    email.value = '';
+    var done = document.getElementById('signupDone');
+    fetch('https://formsubmit.co/ajax/codeinemuzik@gmail.com', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+      body: JSON.stringify({email: email.value, _subject: 'New fan signup - countrycody.com', _template: 'table'})
+    }).then(function(){
+      done.textContent = "You're in \u2014 watch your inbox.";
+      done.style.display = 'block';
+      email.value = '';
+    }).catch(function(){
+      done.textContent = 'That did not go through \u2014 try once more.';
+      done.style.display = 'block';
+    });
   });
 
   // ---- scrollspy: the nav underline follows the section on screen ----

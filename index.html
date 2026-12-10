@@ -173,7 +173,9 @@
   .release .who{letter-spacing:.42em;text-transform:uppercase;color:var(--ink-dim);font-size:15px;margin-bottom:18px}
   .release .feat{color:var(--ink-dim);font-size:15px;margin-top:12px}
   .player{width:100%;border:0;border-radius:4px;display:block;background:#000;margin-top:44px}
-@media(max-width:768px){.player{height:152px}}
+.player-frame{border:3px solid #000;box-shadow:10px 10px 0 rgba(2,5,7,.92);border-radius:4px;overflow:hidden;background:#000;margin-top:44px}
+.player-frame .player{border:0;box-shadow:none;margin-top:0;border-radius:0}
+@media(max-width:768px){.player-frame{height:152px}}
   #music .player{border:2px solid #000;box-shadow:var(--shadow)}
   .more-videos{margin-top:8px}
   .more-videos summary{
@@ -192,7 +194,8 @@
     clip-path:polygon(0 3.5%,4% 1.8%,9% 3.2%,15% 1.2%,22% 3%,29% 1.6%,36% 3.4%,43% 1.4%,50% 3%,57% 1.8%,64% 3.2%,71% 1.2%,78% 3%,85% 1.6%,92% 3.3%,97% 1.8%,100% 3%,100% 96.5%,96% 98.2%,90% 96.8%,83% 98.4%,76% 96.6%,69% 98.2%,62% 96.8%,55% 98.4%,48% 96.6%,41% 98.2%,34% 96.8%,27% 98.4%,20% 96.6%,13% 98.2%,6% 96.8%,0 98.2%);
   }
   .band-in{position:relative;padding:64px 24px;max-width:900px;margin:0 auto}
-  .band .player{margin-top:0;border:3px solid #000;box-shadow:10px 10px 0 rgba(2,5,7,.92)}
+  .band .player{margin-top:0;border:0;box-shadow:none}
+.band .player-frame{margin-top:0}
   .band h2{color:#fff;font-size:clamp(26px,5vw,38px);text-align:center;margin-bottom:30px;letter-spacing:.14em;font-family:"Anton",sans-serif;text-transform:uppercase;font-weight:400}
   .vid-grid{display:grid;grid-template-columns:1fr;gap:18px}
   @media(min-width:640px){.vid-grid{grid-template-columns:repeat(3,1fr)}}
@@ -411,7 +414,7 @@
         </div>
         <img class="side" src="assets/5fd0029f0fc4.jpg" alt="Country Cody in sunglasses in front of an American flag" loading="lazy" />
       </div>
-      <iframe class="player" src="https://open.spotify.com/embed/artist/4xve15jBIQozM8wtfmoXuZ?utm_source=generator&theme=0" height="352" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Country Cody on Spotify"></iframe>
+      <div class="player-frame"><iframe class="player" src="https://open.spotify.com/embed/artist/4xve15jBIQozM8wtfmoXuZ?utm_source=generator&theme=0" height="352" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Country Cody on Spotify"></div></iframe>
     </div>
   </section>
 
